@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snack Ordering App - Printable Guide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* CSS Reset and Basic Setup */
+        
+        body {
+            background-color: #f9f1f7;
+            font-family: 'Inter', sans-serif;
+            color: #333;
+            margin: 0;
+            padding: 20px 0;
+        }
+        /* --- STYLES FOR SCREEN VIEW --- */
+        
+        .a4-page {
+            background: white;
+            width: 100%;
+            height: 100%;
+            /* Giữ chiều cao CỐ ĐỊNH */
+            margin: 20px auto;
+            padding: 12mm;
+            /* [THAY ĐỔI] Giảm lề trang một chút */
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .page-header,
+        .page-footer {
+            text-align: center;
+            flex-shrink: 0;
+        }
+        
+        .page-header h1 {
+            font-size: 35pt;
+            margin: 0 0 5px 0;
+        }
+        
+        .page-header p {
+            font-size: 25pt;
+            color: #666;
+            margin: 0;
+        }
+        
+        .page-content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 7mm;
+            overflow-y: auto;
+        }
+        
+        .page-footer {
+            margin-top: 7mm;
+            /* [THAY ĐỔI] Giảm khoảng cách */
+            width: 210mm;
+            height: 297mm;
+            padding-top: 5mm;
+            border-top: 1px solid #EEE;
+            font-size: 9pt;
+            color: #888;
+        }
+        
+        .content {
+            justify-items: center;
+        }
+        
+        .step-card {
+            border: 1px solid #DDD;
+            border-radius: 8px;
+            padding: 7mm;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            box-sizing: border-box;
+            background-color: #f9f1f7;
+        }
+        
+        .step-card::-webkit-scrollbar {
+            display: none;
+        }
+        
+        .step-card img {
+            width: 100%;
+            /* [THAY ĐỔI QUAN TRỌNG] Tăng chiều cao tối đa của ảnh */
+            max-height: 750px;
+            object-fit: cover;
+            border-radius: 4px;
+            margin-bottom: 4mm;
+            border: 1px solid #EEE;
+        }
+        
+        .step-card h2 {
+            font-size: 30pt;
+            margin: 0 0 3mm 0;
+        }
+        
+        .step-card p.description {
+            font-size: 22pt;
+            color: #555;
+            margin-bottom: 4mm;
+        }
+        
+        .step-card ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            font-size: 15pt;
+            text-align: center;
+        }
+        
+        .step-card ul li {
+            display: flex;
+            align-items: center;
+            margin-bottom: 2.5mm;
+        }
+        
+        .step-card ul li .pay-attention {
+            color: red;
+            font-size: 30px;
+        }
+        
+        .step-card ul li .pay-attention1 {
+            font-size: 30px;
+        }
+        
+        .step-card ul span.number {
+            background-color: #1D4ED8;
+            color: white;
+            border-radius: 50%;
+            width: 22px;
+            height: 22px;
+            font-size: 13pt;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 8px;
+            flex-shrink: 0;
+        }
+        /* --- STYLES FOR PRINTING --- */
+        
+        @media print {
+            @page {
+                size: A4;
+                margin: 0;
+            }
+            body {
+                background-color: #f9f1f7;
+                padding: 0;
+            }
+            .a4-page {
+                margin: 0;
+                padding: 15mm;
+                /* Giữ lề 15mm khi in cho đẹp */
+                box-shadow: none;
+                width: 100%;
+                height: 100%;
+                box-sizing: border-box;
+                page-break-after: always;
+            }
+            .a4-page:last-child {
+                page-break-after: auto;
+            }
+            * {
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="a4-page">
+        <header class="page-header">
+            <h1>Luana 'Olu 'Olu</h1>
+            <p>注文ガイド</p>
+        </header>
+
+        <br class="page-content">
+        <div class="step-card">
+            <img src="./step1.png" alt="Screenshot of browsing the menu">
+            <div class="content">
+                <h2><span style="color:#1D4ED8;">ステップ 1:</span> ショップへのアクセス方法</h2>
+                <ul>
+                    <li><span class="number">1</span> <span><strong>QRコードをスキャン: </strong>LINEの「Luana 'Olu 'Olu」にアクセスします。</span></li>
+                    <li><span class="number">2</span> <span><strong>LINEを開く:</strong> メニューの画像をタップします。</span></li>
+                    <li><span class="number">3</span> <span><strong>注文ページにアクセス:</strong>「ログイン」ボタンをタップします。</span>
+                    </li>
+                    <li><span class="number">4</span> <span><strong>必要事項を入力:</strong> 「登録」ボタンを押して、弊社内で登録が終わるまでお待ちください。</span>
+                    </li>
+                    <li><span class="pay-attention">*</span><span class="pay-attention1"><strong>後で情報を変更した場合は、内容を弊社内で登録するまで、再度お待ちいただく必要があります。</strong></span></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="step-card">
+            <img src="./step2.png" alt="Screenshot of adding desert to cart">
+            <div class="content">
+                <h2><span style="color:#1D4ED8;">ステップ 2:</span>カートに商品を追加する</h2>
+                <ul>
+                    <li><span class="number">1</span> <span><strong>商品を選ぶ:</strong>おすすめリストまたはメニューから注文する商品をタップし、次へページで「カートに入れる」ボタンをタップします。</span></li>
+                    <li><span class="number">2</span> <span><strong>数量を調整:</strong> 「−」「＋」「削除」を使ってカート内の数量を変更できます。</span></li>
+                    <li><span class="number">3</span> <span><strong>配達日と支払い方法を選ぶ:</strong>配送先住所を指定し。　お支払い方法を選択してください。</span></li>
+                    <li><span class="number">4</span> <strong>メッセージを受け取る:</strong> 「注文」ボタンを押すと注文が完了し、LINEで注文内容のメッセージが届きます。 <br> クレジットカードを選択した際は、画面に従ってお支払いを完了してください。</li>
+                </ul>
+            </div>
+        </div>
+        </main>
+    </div>
+
+    <div class="a4-page">
+        <header class="page-header">
+            <h1>Luana 'Olu 'Olu</h1>
+            <p>注文ガイド</p>
+        </header>
+
+        <main class="page-content">
+            <div class="step-card">
+                <img src="step3.png" Screenshot of reviewing the order ">
+                <div class="content ">
+                    <h2> 注文内容を確認する</h2>
+                    <ul>
+                        <li><span class="number ">1</span> <span><strong>履歴を開く:</strong> アプリ内の履歴アイコンをタップするか、LINEのメニューにある「履歴」をタップします。</span></li>
+                        <li><span class="number ">2</span> <span><strong>商品を確認:</strong> 注文履歴を確認できます。</span></li>
+                        <li><span style="color: red; ">*</span> <span class="pay-attention1 "><strong>注文に問題がある場合は、LINEからお問い合わせください。</strong></span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="step-card ">
+                <img src="sp.png " Screenshot of reviewing the order ">
+                <!-- <div class="content ">
+                    <h2> <strong style="font-size: 70px;">沢山のご注文お待ちしております(^^)</strong></h2>
+                </div> -->
+            </div>
+            <!-- <div class="step-card ">
+                <img src="https://placehold.co/1200x900/EBF4FF/1D4ED8?text=Confirmation+Screenshot " alt="Screenshot of order confirmation ">
+                <div class="content ">
+                    <h2><span style="color:#1D4ED8; ">Step 4:</span> Confirm and Place Order</h2>
+                    <p class="description ">Almost done! Just confirm your details.</p>
+                    <ul>
+                        <li><span class="number ">1</span> <span><strong>Enter Information:</strong> Fill in your name, table number, etc.</span>
+                        </li>
+                        <li><span class="number ">2</span> <span><strong>Confirm Order:</strong> Tap the final "Place Order " button.</span></li>
+                        <li><span class="number ">3</span> <span><strong>Confirmation:</strong> You will see a success
+                                message.</span></li>
+                        </ul>
+                </div>
+            </div> -->
+        </main>
+    </div>
+
+
+</body>
+
+</html>
